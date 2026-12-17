@@ -1,0 +1,125 @@
+{
+  "name": "Strength, speed & quickness",
+  "cycleWeeks": 4,
+  "deloadWeek": 4,
+  "equipment": {
+    "bars": { "barbell": 45, "trapbar": 55, "ezbar": 25 },
+    "plates": [45, 35, 25, 10, 5, 2.5],
+    "step": {
+      "lowerBarbell": 10,
+      "default": 5
+    }
+  },
+  "rules": [
+    { "title": "Order", "text": "Jumps, throws and cleans go first, while you're fresh, at max intent with full rest. End the set when speed or landings get sloppy." },
+    { "title": "Progression", "text": "In weeks 1–3, once every set hits the top of the rep range, add 5–10 lb on lower lifts and 2.5–5 lb on upper lifts next time." },
+    { "title": "Week 4 deload", "text": "One fewer set, about 10% lighter. Then start week 1 again a little heavier." },
+    { "title": "Warm-up, 8–10 min", "text": "Bike or jog, hip and ankle mobility, 2×10 pogo hops, then 2–3 build-up sets of the first main lift." },
+    { "title": "Runs", "text": "Keep the 2-mile runs on upper days so your legs are fresh for lower days." }
+  ],
+  "rest": {
+    "day": "sun",
+    "label": "Sun",
+    "name": "Rest",
+    "note": "Walk, stretch, eat and sleep."
+  },
+  "days": [
+    {
+      "key": "mon",
+      "label": "Mon",
+      "name": "Lower A",
+      "focus": "Max strength",
+      "type": "lower",
+      "exercises": [
+        { "name": "Box Jump", "target": "3×3", "rest": "2 min", "equipment": "bodyweight", "cue": "Primer. Step down and fully reset each rep.", "bodyweight": true },
+        { "name": "Back Squat", "target": "4×4-6", "rest": "3 min", "equipment": "barbell", "cue": "Main lift. Leave 1–2 reps in the tank." },
+        { "name": "Romanian Deadlift", "target": "3×6-8", "rest": "2 min", "equipment": "barbell", "cue": "Hips back, soft knees, big hamstring stretch." },
+        { "name": "Bulgarian Split Squat", "target": "3×8/leg", "rest": "90 s", "equipment": "dumbbell", "cue": "A slight forward lean puts more work on the glute." },
+        { "name": "Barbell Hip Thrust", "target": "3×8", "rest": "90 s", "equipment": "barbell", "cue": "1-sec squeeze at the top, chin tucked." },
+        { "name": "Nordic Ham Curl", "target": "3×5", "rest": "90 s", "equipment": "bodyweight", "cue": "Swap for lying leg curl 3×8 if needed.", "bodyweight": true },
+        { "name": "Standing Calf Raise", "target": "3×10-12", "rest": "60 s", "equipment": "machine", "cue": "2-sec pause at the bottom." }
+      ]
+    },
+    {
+      "key": "tue",
+      "label": "Tue",
+      "name": "Upper A",
+      "focus": "Strength",
+      "type": "upper",
+      "exercises": [
+        { "name": "Med Ball Chest Pass", "target": "3×5", "rest": "60 s", "equipment": "other", "cue": "Throw as hard as you can into a wall." },
+        { "name": "Bench Press", "target": "4×4-6", "rest": "3 min", "equipment": "barbell", "cue": "Main lift. Drive your feet, keep the upper back tight." },
+        { "name": "Weighted Pull-Up", "target": "4×5-6", "rest": "2–3 min", "equipment": "added", "cue": "Log the added weight only." },
+        { "name": "Standing Overhead Press", "target": "3×6-8", "rest": "2 min", "equipment": "barbell", "cue": "Squeeze your glutes, no leaning back." },
+        { "name": "Chest-Supported DB Row", "target": "3×8-10", "rest": "90 s", "equipment": "dumbbell", "cue": "Pull your elbows to your hips." },
+        { "name": "Lateral Raise", "target": "3×12-15", "rest": "60 s", "equipment": "dumbbell", "cue": "Controlled, stop at shoulder height." },
+        { "name": "Rope Triceps Pushdown", "target": "3×10-12", "rest": "60 s", "equipment": "cable", "cue": "Spread the rope at the bottom." }
+      ]
+    },
+    {
+      "key": "wed",
+      "label": "Wed",
+      "name": "Lower B",
+      "focus": "Speed & power",
+      "type": "lower",
+      "exercises": [
+        { "name": "Broad Jump", "target": "4×3", "rest": "90 s", "equipment": "bodyweight", "cue": "Stick the landing. Max distance each rep.", "bodyweight": true },
+        { "name": "Hang Power Clean", "target": "4×3", "rest": "2–3 min", "equipment": "barbell", "cue": "Fast elbows. Sub: kettlebell swing 4×8." },
+        { "name": "Trap Bar Deadlift", "target": "4×3", "rest": "2–3 min", "equipment": "trapbar", "cue": "About 70–75% of max, moved as fast as you can." },
+        { "name": "Front Squat", "target": "3×5", "rest": "2–3 min", "equipment": "barbell", "cue": "Elbows high, upright torso." },
+        { "name": "Single-Leg RDL", "target": "3×8/leg", "rest": "90 s", "equipment": "dumbbell", "cue": "Hips square, reach long." },
+        { "name": "Copenhagen Plank", "target": "3×20s/side", "rest": "60 s", "equipment": "bodyweight", "cue": "Adductor strength for cutting. Log seconds as reps.", "bodyweight": true },
+        { "name": "Seated Calf Raise", "target": "3×15", "rest": "60 s", "equipment": "machine", "cue": "Full range, slow negatives." }
+      ]
+    },
+    {
+      "key": "thu",
+      "label": "Thu",
+      "name": "Upper B",
+      "focus": "Power & pull",
+      "type": "upper",
+      "exercises": [
+        { "name": "Push Press", "target": "4×3", "rest": "2–3 min", "equipment": "barbell", "cue": "Quick dip, violent drive." },
+        { "name": "Pendlay Row", "target": "4×5", "rest": "2 min", "equipment": "barbell", "cue": "Bar from the floor each rep, flat back." },
+        { "name": "Incline DB Press", "target": "3×8-10", "rest": "90 s", "equipment": "dumbbell", "cue": "30° bench, control the bottom." },
+        { "name": "Neutral-Grip Lat Pulldown", "target": "3×10", "rest": "90 s", "equipment": "cable", "cue": "Chest up, pull to the collarbone." },
+        { "name": "Face Pull", "target": "3×15", "rest": "60 s", "equipment": "cable", "cue": "Pull to your eyes, thumbs back." },
+        { "name": "Dips", "target": "3×8-12", "rest": "90 s", "equipment": "added", "cue": "Add weight once 12 is easy." },
+        { "name": "Hammer Curl", "target": "3×10", "rest": "60 s", "equipment": "dumbbell", "cue": "No swinging." }
+      ]
+    },
+    {
+      "key": "fri",
+      "label": "Fri",
+      "name": "Lower C",
+      "focus": "Quickness & hips",
+      "type": "lower",
+      "exercises": [
+        { "name": "Lateral Bound", "target": "4×4/side", "rest": "90 s", "equipment": "bodyweight", "cue": "Stick each landing for 1 sec, then go.", "bodyweight": true },
+        { "name": "Depth Jump", "target": "3×4", "rest": "2 min", "equipment": "bodyweight", "cue": "Drop from 12–18 in, minimal ground time.", "bodyweight": true },
+        { "name": "DB Reverse Lunge", "target": "3×8/leg", "rest": "90 s", "equipment": "dumbbell", "cue": "Drive through the front heel." },
+        { "name": "Cossack Squat", "target": "3×6/side", "rest": "60 s", "equipment": "other", "cue": "Go as low as you can control; add a KB when it's easy." },
+        { "name": "Single-Leg Hip Thrust", "target": "3×10/leg", "rest": "60 s", "equipment": "dumbbell", "cue": "Back on a bench, DB on the hip when it's easy." },
+        { "name": "Cable Hip Abduction", "target": "3×12/leg", "rest": "60 s", "equipment": "cable", "cue": "Slow and controlled, for hip stability." },
+        { "name": "Tibialis Raise", "target": "3×15", "rest": "60 s", "equipment": "other", "cue": "Shin strength for braking and cutting." }
+      ]
+    },
+    {
+      "key": "sat",
+      "label": "Sat",
+      "name": "Upper C",
+      "focus": "Size",
+      "type": "upper",
+      "exercises": [
+        { "name": "Flat DB Bench Press", "target": "3×8-10", "rest": "90 s", "equipment": "dumbbell", "cue": "Full stretch at the bottom." },
+        { "name": "Seated Cable Row", "target": "3×10-12", "rest": "90 s", "equipment": "cable", "cue": "Pause with your shoulder blades squeezed." },
+        { "name": "Pull-Up", "target": "3×AMRAP", "rest": "90 s", "equipment": "bodyweight", "cue": "Bodyweight. Log reps only.", "bodyweight": true },
+        { "name": "Arnold Press", "target": "3×10", "rest": "90 s", "equipment": "dumbbell", "cue": "Rotate smoothly." },
+        { "name": "Cable Fly", "target": "3×12", "rest": "60 s", "equipment": "cable", "cue": "Squeeze and hold for 1 sec." },
+        { "name": "Rear Delt Fly", "target": "3×15", "rest": "60 s", "equipment": "dumbbell", "cue": "Light weight, strict form." },
+        { "name": "EZ-Bar Curl", "target": "3×10", "rest": "60 s", "equipment": "ezbar", "cue": "Elbows pinned." },
+        { "name": "Overhead Triceps Extension", "target": "3×12", "rest": "60 s", "equipment": "cable", "cue": "Cable or DB, deep stretch." }
+      ]
+    }
+  ]
+}
